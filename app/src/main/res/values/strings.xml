@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Practica1</string>
+    <string name="welcome_message">¡Bienvenido!</string>
+    <string name="enter_name_hint">Ingresa tu nombre</string>
+    <string name="button_greet">Saludar</string>
+    <string name="button_reset">Reiniciar</string>
+    <string name="personalized_greeting">¡Hola, %1$s! Bienvenido a la aplicación</string>
+    <string name="empty_name_error">Por favor ingresa tu nombre</string>
+    <string name="invalid_name_error">El nombre solo puede contener letras</string>
+    <string name="profile_image">Imagen de perfil</string>
+</resources>

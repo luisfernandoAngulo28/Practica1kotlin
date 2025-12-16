@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    
+    <!-- Triángulo Naranja Superior Derecho -->
+    <path
+        android:pathData="M40,40 L472,40 L40,472 Z"
+        android:fillColor="#F88909"/>
+    
+    <!-- Triángulo Morado/Rosa Inferior Izquierdo -->
+    <path
+        android:pathData="M40,40 L40,472 L256,256 Z"
+        android:fillColor="#B139D0"/>
+    
+    <!-- Triángulo Azul/Morado Inferior Derecho -->
+    <path
+        android:pathData="M40,472 L472,472 L256,256 Z"
+        android:fillColor="#0095D5"/>
+    
+    <!-- Blanco centro para mejor contraste -->
+    <path
+        android:pathData="M256,256 L472,40 L472,256 Z"
+        android:fillColor="#FFFFFF"/>
+</vector>
